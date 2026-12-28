@@ -1,0 +1,17 @@
+{
+  "advisorModel": "claude-opus-5-5",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"<HOME>/.claude/hooks/agent_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

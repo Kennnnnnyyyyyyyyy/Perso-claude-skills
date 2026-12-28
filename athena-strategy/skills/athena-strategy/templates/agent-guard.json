@@ -1,0 +1,6 @@
+{
+  "$comment": "Read by ~/.claude/hooks/agent_guard.py (athena-strategy). globalGuard: 'on' (default) or 'project' when this repo ships its own guard. leadOwned: extra globs module-builder may not edit (defaults: .claude/**, CLAUDE.md, AGENTS.md, CI files). qaCommands: extra exact command prefixes qa-audit may run.",
+  "globalGuard": "on",
+  "leadOwned": [],
+  "qaCommands": []
+}
